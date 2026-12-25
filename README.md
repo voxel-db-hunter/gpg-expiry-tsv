@@ -1,0 +1,1 @@
+Scans added GPG fingerprints from git diff stdin, queries local key expiration dates, and writes TSV to stdout with a -q flag to omit the header.
