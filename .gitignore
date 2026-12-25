@@ -1,0 +1,5 @@
+# local ignores - voxel-db-hunter
+*.log
+.DS_Store
+*.swo
+.cache/
